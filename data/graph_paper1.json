@@ -1,0 +1,1739 @@
+{
+  "seed_id": "https://openalex.org/W3215248284",
+  "nodes": [
+    {
+      "id": "https://openalex.org/W3215248284",
+      "label": "Comparison of TCF4 repeat expansion length in corneal endothelium and leukocytes of patients with Fuchs endothelial corneal dystrophy",
+      "short_label": "Wieben, 2021",
+      "year": 2021,
+      "cited_by_count": 16,
+      "authors": [
+        "Eric D. Wieben",
+        "Ross A. Aleff",
+        "Tommy A. Rinkoski",
+        "Keith H. Baratz",
+        "Shubham Basu"
+      ],
+      "doi": "https://doi.org/10.1371/journal.pone.0260837",
+      "is_seed": true,
+      "rank": 0,
+      "affinity_to_seed": 1.0,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W3046046028",
+      "label": "TCF4-mediated Fuchs endothelial corneal dystrophy: Insights into a common trinucleotide repeat-associated disease",
+      "short_label": "Fautsch, 2020",
+      "year": 2020,
+      "cited_by_count": 137,
+      "authors": [
+        "Michael P. Fautsch",
+        "Eric D. Wieben",
+        "Keith H. Baratz",
+        "Nihar Bhattacharyya",
+        "Amanda N. Sadan"
+      ],
+      "doi": "https://doi.org/10.1016/j.preteyeres.2020.100883",
+      "is_seed": false,
+      "rank": 1,
+      "affinity_to_seed": 0.396484,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W1990604299",
+      "label": "A Common Trinucleotide Repeat Expansion within the Transcription Factor 4 (TCF4, E2-2) Gene Predicts Fuchs Corneal Dystrophy",
+      "short_label": "Wieben, 2012",
+      "year": 2012,
+      "cited_by_count": 277,
+      "authors": [
+        "Eric D. Wieben",
+        "Ross A. Aleff",
+        "Nirubol Tosakulwong",
+        "Malinda L. Butz",
+        "W. Edward Highsmith"
+      ],
+      "doi": "https://doi.org/10.1371/journal.pone.0049083",
+      "is_seed": false,
+      "rank": 2,
+      "affinity_to_seed": 0.37902,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2783862421",
+      "label": "Oligonucleotides targeting TCF4 triplet repeat expansion inhibit RNA foci and mis-splicing in Fuchs\u2019 dystrophy",
+      "short_label": "Hu, 2018",
+      "year": 2018,
+      "cited_by_count": 75,
+      "authors": [
+        "Jiaxin Hu",
+        "Ziye Rong",
+        "Xin Gong",
+        "Zhengyang Zhou",
+        "Vivek Sharma"
+      ],
+      "doi": "https://doi.org/10.1093/hmg/ddy018",
+      "is_seed": false,
+      "rank": 3,
+      "affinity_to_seed": 0.326876,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2971337260",
+      "label": "Gene Expression and Missplicing in the Corneal Endothelium of Patients With a <i>TCF4</i> Trinucleotide Repeat Expansion Without Fuchs' Endothelial Corneal Dystrophy",
+      "short_label": "Wieben, 2019",
+      "year": 2019,
+      "cited_by_count": 26,
+      "authors": [
+        "Eric D. Wieben",
+        "Keith H. Baratz",
+        "Ross A. Aleff",
+        "Krishna R. Kalari",
+        "Xiaojia Tang"
+      ],
+      "doi": "https://doi.org/10.1167/iovs.19-27689",
+      "is_seed": false,
+      "rank": 4,
+      "affinity_to_seed": 0.294535,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4399738854",
+      "label": "Dysregulation of the<i>TCF4</i>Isoform in Corneal Endothelial Cells of Patients With Fuchs Endothelial Corneal Dystrophy",
+      "short_label": "Honda, 2024",
+      "year": 2024,
+      "cited_by_count": 11,
+      "authors": [
+        "Tetsuro Honda",
+        "Tatsuya Nakagawa",
+        "Taichi Yuasa",
+        "Yuichi Tokuda",
+        "Masakazu Nakano"
+      ],
+      "doi": "https://doi.org/10.1167/iovs.65.6.27",
+      "is_seed": false,
+      "rank": 5,
+      "affinity_to_seed": 0.293178,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2030663973",
+      "label": "RNA Toxicity and Missplicing in the Common Eye Disease Fuchs Endothelial Corneal Dystrophy",
+      "short_label": "Du, 2015",
+      "year": 2015,
+      "cited_by_count": 138,
+      "authors": [
+        "Jintang Du",
+        "Ross A. Aleff",
+        "Elisabetta Soragni",
+        "Krishna R. Kalari",
+        "Jinfu Nie"
+      ],
+      "doi": "https://doi.org/10.1074/jbc.m114.621607",
+      "is_seed": false,
+      "rank": 6,
+      "affinity_to_seed": 0.278341,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4377091852",
+      "label": "The <i>TCF4</i> Trinucleotide Repeat Expansion of Fuchs\u2019 Endothelial Corneal Dystrophy: Implications for the Anterior Segment of the Eye",
+      "short_label": "Hu, 2023",
+      "year": 2023,
+      "cited_by_count": 8,
+      "authors": [
+        "Jiaxin Hu",
+        "Xin Gong",
+        "Samantha T. Johnson",
+        "David R. Corey",
+        "V. Vinod Mootha"
+      ],
+      "doi": "https://doi.org/10.1167/iovs.64.5.16",
+      "is_seed": false,
+      "rank": 7,
+      "affinity_to_seed": 0.277496,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4409199123",
+      "label": "Genotyping methods for Fuchs corneal endothelial dystrophy",
+      "short_label": "Onitiu, 2025",
+      "year": 2025,
+      "cited_by_count": 0,
+      "authors": [
+        "Daria Onitiu",
+        "In\u00e8s Harzallah",
+        "Hanielle Va\u00eftinadapoul\u00e9",
+        "Fr\u00e9d\u00e9ric Mascarelli",
+        "Renaud Touraine"
+      ],
+      "doi": "https://doi.org/10.1016/j.jfo.2025.104509",
+      "is_seed": false,
+      "rank": 8,
+      "affinity_to_seed": 0.268716,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2954883601",
+      "label": "Amplification-free long-read sequencing of TCF4 expanded trinucleotide repeats in Fuchs Endothelial Corneal Dystrophy",
+      "short_label": "Wieben, 2019",
+      "year": 2019,
+      "cited_by_count": 25,
+      "authors": [
+        "Eric D. Wieben",
+        "Ross A. Aleff",
+        "Shubham Basu",
+        "Vivekananda Sarangi",
+        "Brett Bowman"
+      ],
+      "doi": "https://doi.org/10.1371/journal.pone.0219446",
+      "is_seed": false,
+      "rank": 9,
+      "affinity_to_seed": 0.268213,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2582255770",
+      "label": "Trinucleotide Repeat Expansion in the Transcription Factor 4 ( <i>TCF4</i> ) Gene Leads to Widespread mRNA Splicing Changes in Fuchs' Endothelial Corneal Dystrophy",
+      "short_label": "Wieben, 2017",
+      "year": 2017,
+      "cited_by_count": 84,
+      "authors": [
+        "Eric D. Wieben",
+        "Ross A. Aleff",
+        "Xiaojia Tang",
+        "Malinda L. Butz",
+        "Krishna R. Kalari"
+      ],
+      "doi": "https://doi.org/10.1167/iovs.16-20900",
+      "is_seed": false,
+      "rank": 10,
+      "affinity_to_seed": 0.267777,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4283689263",
+      "label": "<i>TCF4</i> trinucleotide repeat expansions and UV irradiation increase susceptibility to ferroptosis in Fuchs endothelial corneal dystrophy",
+      "short_label": "Saha, 2022",
+      "year": 2022,
+      "cited_by_count": 1,
+      "authors": [
+        "Sanjib Saha",
+        "Jessica M. Skeie",
+        "Gregory A. Schmidt",
+        "Tim Eggleston",
+        "Hanna Shevalye"
+      ],
+      "doi": "https://doi.org/10.1101/2022.06.27.497862",
+      "is_seed": false,
+      "rank": 11,
+      "affinity_to_seed": 0.266006,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4407939411",
+      "label": "Transcriptional Profiling of Patients With Fuchs Endothelial Corneal Dystrophy With and Without Trinucleotide Repeat Expansion in TCF4",
+      "short_label": "Nakagawa, 2025",
+      "year": 2025,
+      "cited_by_count": 2,
+      "authors": [
+        "Tatsuya Nakagawa",
+        "Yuichi Tokuda",
+        "Masakazu Nakano",
+        "Ayana Tateishi",
+        "Mari Yasunaga"
+      ],
+      "doi": "https://doi.org/10.1097/ico.0000000000003841",
+      "is_seed": false,
+      "rank": 12,
+      "affinity_to_seed": 0.256397,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4412686623",
+      "label": "Long-Range PCR and Nanopore Sequencing Enables High-Throughput Detection of TCF4 Trinucleotide Repeat Expansions in Fuchs Endothelial Corneal Dystrophy",
+      "short_label": "Alayed, 2025",
+      "year": 2025,
+      "cited_by_count": 0,
+      "authors": [
+        "Bushra Alayed",
+        "Salina Siddiqui",
+        "Seema Anand",
+        "Chris F. Inglehearn",
+        "Christopher M. Watson"
+      ],
+      "doi": "https://doi.org/10.1007/s40291-025-00803-8",
+      "is_seed": false,
+      "rank": 13,
+      "affinity_to_seed": 0.255417,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W3094717795",
+      "label": "The Fuchs corneal dystrophy-associated CTG repeat expansion in the TCF4 gene affects transcription from its alternative promoters",
+      "short_label": "Sirp, 2020",
+      "year": 2020,
+      "cited_by_count": 21,
+      "authors": [
+        "Alex Sirp",
+        "Kristian Leite",
+        "J\u00fcrgen Tuvikene",
+        "Kaja Nurm",
+        "Mari Sepp"
+      ],
+      "doi": "https://doi.org/10.1038/s41598-020-75437-3",
+      "is_seed": false,
+      "rank": 14,
+      "affinity_to_seed": 0.250992,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4413006345",
+      "label": "Repeat Expansion and Somatic Instability in <i>TCF4</i> in Patients With Fuchs Endothelial Corneal Dystrophy Identified by Small Pool PCR",
+      "short_label": "Maeno, 2025",
+      "year": 2025,
+      "cited_by_count": 0,
+      "authors": [
+        "Sayo Maeno",
+        "Arisa Yamashita",
+        "Yoshinori Oie",
+        "Ryota Koto",
+        "Chifune Kai"
+      ],
+      "doi": "https://doi.org/10.1167/iovs.66.11.14",
+      "is_seed": false,
+      "rank": 15,
+      "affinity_to_seed": 0.237385,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W3118244029",
+      "label": "Disease Expression and Familial Transmission of Fuchs Endothelial Corneal Dystrophy With and Without CTG18.1 Expansion",
+      "short_label": "Xu, 2021",
+      "year": 2021,
+      "cited_by_count": 13,
+      "authors": [
+        "Timothy T. Xu",
+        "Yi\u2010Ju Li",
+        "Natalie A. Afshari",
+        "Ross A. Aleff",
+        "Tommy A. Rinkoski"
+      ],
+      "doi": "https://doi.org/10.1167/iovs.62.1.17",
+      "is_seed": false,
+      "rank": 16,
+      "affinity_to_seed": 0.23622,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4402418538",
+      "label": "TCF4 trinucleotide repeat expansions and UV irradiation increase susceptibility to ferroptosis in Fuchs endothelial corneal dystrophy",
+      "short_label": "Saha, 2024",
+      "year": 2024,
+      "cited_by_count": 15,
+      "authors": [
+        "Sanjib Saha",
+        "Jessica M. Skeie",
+        "Gregory A. Schmidt",
+        "Tim Eggleston",
+        "Hanna Shevalye"
+      ],
+      "doi": "https://doi.org/10.1016/j.redox.2024.103348",
+      "is_seed": false,
+      "rank": 17,
+      "affinity_to_seed": 0.229239,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W1965941046",
+      "label": "Proliferative Response of Corneal Endothelial Cells from Young and Older Donors",
+      "short_label": "Zhu, 2004",
+      "year": 2004,
+      "cited_by_count": 261,
+      "authors": [
+        "Cheng Zhu",
+        "Nancy C. Joyce"
+      ],
+      "doi": "https://doi.org/10.1167/iovs.03-0814",
+      "is_seed": false,
+      "rank": 18,
+      "affinity_to_seed": 0.218122,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4409833347",
+      "label": "Comprehensive analysis of splicing variants in corneal endothelial cells of patients with Fuchs endothelial corneal dystrophy",
+      "short_label": "Yuasa, 2025",
+      "year": 2025,
+      "cited_by_count": 2,
+      "authors": [
+        "Taichi Yuasa",
+        "Yuichi Tokuda",
+        "Masakazu Nakano",
+        "Kei Tashiro",
+        "Theofilos Tourtas"
+      ],
+      "doi": "https://doi.org/10.1038/s41598-025-92119-0",
+      "is_seed": false,
+      "rank": 19,
+      "affinity_to_seed": 0.216818,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W1984359015",
+      "label": "Functional Diversity of Human Basic Helix-Loop-Helix Transcription Factor TCF4 Isoforms Generated by Alternative 5\u2032 Exon Usage and Splicing",
+      "short_label": "Sepp, 2011",
+      "year": 2011,
+      "cited_by_count": 138,
+      "authors": [
+        "Mari Sepp",
+        "Kaja Kannike",
+        "Ave Eesmaa",
+        "Mari Urb",
+        "T\u00f5nis Timmusk"
+      ],
+      "doi": "https://doi.org/10.1371/journal.pone.0022138",
+      "is_seed": false,
+      "rank": 20,
+      "affinity_to_seed": 0.216399,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4413683857",
+      "label": "The PERK\u2013p38 MAPK Axis Drives Endoplasmic Reticulum Stress-Induced Apoptosis in Fuchs Endothelial Corneal Dystrophy",
+      "short_label": "Onishi, 2025",
+      "year": 2025,
+      "cited_by_count": 1,
+      "authors": [
+        "Takako Onishi",
+        "Taichi Yuasa",
+        "Naohiko Ueda",
+        "Kenji Miyadai",
+        "Theofilos Tourtas"
+      ],
+      "doi": "https://doi.org/10.1167/iovs.66.11.63",
+      "is_seed": false,
+      "rank": 21,
+      "affinity_to_seed": 0.214255,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4390752144",
+      "label": "U-Net Convolutional Neural Network for Real-Time Prediction of the Number of Cultured Corneal Endothelial Cells for Cellular Therapy",
+      "short_label": "Okumura, 2024",
+      "year": 2024,
+      "cited_by_count": 4,
+      "authors": [
+        "Naoki Okumura",
+        "Takeru Nishikawa",
+        "C. Imafuku",
+        "Yuki Matsuoka",
+        "Yuna Miyawaki"
+      ],
+      "doi": "https://doi.org/10.3390/bioengineering11010071",
+      "is_seed": false,
+      "rank": 22,
+      "affinity_to_seed": 0.213333,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4402536159",
+      "label": "Tissue-specific TCF4 triplet repeat instability revealed by optical genome mapping",
+      "short_label": "Zarouchlioti, 2024",
+      "year": 2024,
+      "cited_by_count": 15,
+      "authors": [
+        "Christina Zarouchlioti",
+        "St\u00e9phanie Efthymiou",
+        "Stefano Facchini",
+        "Natalia Dominik",
+        "Nihar Bhattacharyya"
+      ],
+      "doi": "https://doi.org/10.1016/j.ebiom.2024.105328",
+      "is_seed": false,
+      "rank": 23,
+      "affinity_to_seed": 0.208899,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4410397066",
+      "label": "Associations between measures of oestrogen exposure and severity of Fuchs endothelial corneal dystrophy",
+      "short_label": "Petrela, 2025",
+      "year": 2025,
+      "cited_by_count": 2,
+      "authors": [
+        "Redion B. Petrela",
+        "Chandra Divyash Chhetri",
+        "Ahmad Najafi",
+        "Zhaoqi Zhang",
+        "Tommy A. Rinkoski"
+      ],
+      "doi": "https://doi.org/10.1136/bmjophth-2024-001884",
+      "is_seed": false,
+      "rank": 24,
+      "affinity_to_seed": 0.203125,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4386055762",
+      "label": "The Evolving Therapeutics of Endothelial Disease",
+      "short_label": "Huertas-Bello, 2023",
+      "year": 2023,
+      "cited_by_count": 2,
+      "authors": [
+        "Marcela Huertas-Bello",
+        "Alfonso L. Sabater",
+        "Ellen H. Koo"
+      ],
+      "doi": "https://doi.org/10.1097/ebct.0000000000000015",
+      "is_seed": false,
+      "rank": 25,
+      "affinity_to_seed": 0.19497,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2120919253",
+      "label": "Morphologic Variations in Graft Endothelium",
+      "short_label": "Rao, 1980",
+      "year": 1980,
+      "cited_by_count": 25,
+      "authors": [
+        "Gullapalli N. Rao",
+        "R. E. Stevens",
+        "Alan Mandelberg",
+        "James V. Aquavella"
+      ],
+      "doi": "https://doi.org/10.1001/archopht.1980.01020040255008",
+      "is_seed": false,
+      "rank": 26,
+      "affinity_to_seed": 0.241429,
+      "community": 2
+    },
+    {
+      "id": "https://openalex.org/W2030765653",
+      "label": "Peripheral Recipient Endothelium following Corneal Transplantation",
+      "short_label": "Rao, 1981",
+      "year": 1981,
+      "cited_by_count": 17,
+      "authors": [
+        "Gullapalli N. Rao",
+        "James V. Aquavella"
+      ],
+      "doi": "https://doi.org/10.1016/s0161-6420(81)35083-0",
+      "is_seed": false,
+      "rank": 27,
+      "affinity_to_seed": 0.236397,
+      "community": 2
+    },
+    {
+      "id": "https://openalex.org/W2023212113",
+      "label": "Clinical Investigations on the Corneal Endothelium",
+      "short_label": "Mishima, 1982",
+      "year": 1982,
+      "cited_by_count": 111,
+      "authors": [
+        "S Mishima"
+      ],
+      "doi": "https://doi.org/10.1016/s0161-6420(82)34755-7",
+      "is_seed": false,
+      "rank": 28,
+      "affinity_to_seed": 0.235048,
+      "community": 1
+    },
+    {
+      "id": "https://openalex.org/W2430389303",
+      "label": "Effect of brinolase on corneal endothelium.",
+      "short_label": "Hull, 1976",
+      "year": 1976,
+      "cited_by_count": 0,
+      "authors": [
+        "D. Hull",
+        "KARL M. BOWMAN",
+        "K Green"
+      ],
+      "doi": null,
+      "is_seed": false,
+      "rank": 29,
+      "affinity_to_seed": 0.233437,
+      "community": 3
+    },
+    {
+      "id": "https://openalex.org/W2109436341",
+      "label": "Molecular basis of myotonic dystrophy: Expansion of a trinucleotide (CTG) repeat at the 3\u2032 end of a transcript encoding a protein kinase family member",
+      "short_label": "Brook, 1992",
+      "year": 1992,
+      "cited_by_count": 2767,
+      "authors": [
+        "J. David Brook",
+        "Mila E. McCurrach",
+        "H G Harley",
+        "Alan Buckler",
+        "Deanna M. Church"
+      ],
+      "doi": "https://doi.org/10.1016/0092-8674(92)90154-5",
+      "is_seed": false,
+      "rank": 30,
+      "affinity_to_seed": 0.180303,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2095525625",
+      "label": "<i>TCF4</i>Triplet Repeat Expansion and Nuclear RNA Foci in Fuchs' Endothelial Corneal Dystrophy",
+      "short_label": "Mootha, 2015",
+      "year": 2015,
+      "cited_by_count": 107,
+      "authors": [
+        "V. Vinod Mootha",
+        "Imran Hussain",
+        "Khrishen Cunnusamy",
+        "Eric Graham",
+        "Xin Gong"
+      ],
+      "doi": "https://doi.org/10.1167/iovs.14-16222",
+      "is_seed": false,
+      "rank": 31,
+      "affinity_to_seed": 0.200068,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2792242994",
+      "label": "Antisense Therapy for a Common Corneal Dystrophy Ameliorates TCF4 Repeat Expansion-Mediated Toxicity",
+      "short_label": "Zarouchlioti, 2018",
+      "year": 2018,
+      "cited_by_count": 90,
+      "authors": [
+        "Christina Zarouchlioti",
+        "Beatriz Sanchez-Pintado",
+        "Nathaniel J. Hafford\u2010Tear",
+        "Pontus Klein",
+        "Petra Li\u0161kov\u00e1"
+      ],
+      "doi": "https://doi.org/10.1016/j.ajhg.2018.02.010",
+      "is_seed": false,
+      "rank": 32,
+      "affinity_to_seed": 0.219016,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W3031329779",
+      "label": "Analyzing pre-symptomatic tissue to gain insights into the molecular and mechanistic origins of late-onset degenerative trinucleotide repeat disease",
+      "short_label": "Chu, 2020",
+      "year": 2020,
+      "cited_by_count": 47,
+      "authors": [
+        "Yongjun Chu",
+        "Jiaxin Hu",
+        "Hanquan Liang",
+        "Mohammed Kanchwala",
+        "Chao Xing"
+      ],
+      "doi": "https://doi.org/10.1093/nar/gkaa422",
+      "is_seed": false,
+      "rank": 33,
+      "affinity_to_seed": 0.204486,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W1679249983",
+      "label": "Fuchs Corneal Dystrophy",
+      "short_label": "Eghrari, 2015",
+      "year": 2015,
+      "cited_by_count": 86,
+      "authors": [
+        "Allen O. Eghrari",
+        "S. Amer Riazuddin",
+        "John D. Gottsch"
+      ],
+      "doi": "https://doi.org/10.1016/bs.pmbts.2015.04.005",
+      "is_seed": false,
+      "rank": 34,
+      "affinity_to_seed": 0.223204,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4378576241",
+      "label": "RNA-Seq\u2013based transcriptome analysis of corneal endothelial cells derived from patients with Fuchs endothelial corneal dystrophy",
+      "short_label": "Nakagawa, 2023",
+      "year": 2023,
+      "cited_by_count": 27,
+      "authors": [
+        "Tatsuya Nakagawa",
+        "Yuichi Tokuda",
+        "Masakazu Nakano",
+        "Yuya Komori",
+        "Naoya Hanada"
+      ],
+      "doi": "https://doi.org/10.1038/s41598-023-35468-y",
+      "is_seed": false,
+      "rank": 35,
+      "affinity_to_seed": 0.194183,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W3100370153",
+      "label": "Transcriptome dataset of human corneal endothelium based on ribosomal RNA-depleted RNA-Seq data",
+      "short_label": "Tokuda, 2020",
+      "year": 2020,
+      "cited_by_count": 31,
+      "authors": [
+        "Yuichi Tokuda",
+        "Naoki Okumura",
+        "Yuya Komori",
+        "Naoya Hanada",
+        "Kei Tashiro"
+      ],
+      "doi": "https://doi.org/10.1038/s41597-020-00754-1",
+      "is_seed": false,
+      "rank": 36,
+      "affinity_to_seed": 0.194444,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2811402375",
+      "label": "Gene expression in the corneal endothelium of Fuchs endothelial corneal dystrophy patients with and without expansion of a trinucleotide repeat in TCF4",
+      "short_label": "Wieben, 2018",
+      "year": 2018,
+      "cited_by_count": 45,
+      "authors": [
+        "Eric D. Wieben",
+        "Ross A. Aleff",
+        "Xiaojia Tang",
+        "Krishna R. Kalari",
+        "Leo J. Maguire"
+      ],
+      "doi": "https://doi.org/10.1371/journal.pone.0200005",
+      "is_seed": false,
+      "rank": 37,
+      "affinity_to_seed": 0.190407,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2137262127",
+      "label": "SLC4A11 mutations in Fuchs endothelial corneal dystrophy",
+      "short_label": "Vithana, 2007",
+      "year": 2007,
+      "cited_by_count": 253,
+      "authors": [
+        "Eranga N. Vithana",
+        "Patricio E. Morgan",
+        "Vedam L. Ramprasad",
+        "Donald Tan",
+        "Victor H. K. Yong"
+      ],
+      "doi": "https://doi.org/10.1093/hmg/ddm337",
+      "is_seed": false,
+      "rank": 38,
+      "affinity_to_seed": 0.209167,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2051038429",
+      "label": "Missense Mutations in TCF8 Cause Late-Onset Fuchs Corneal Dystrophy and Interact with FCD4 on Chromosome 9p",
+      "short_label": "Riazuddin, 2010",
+      "year": 2010,
+      "cited_by_count": 185,
+      "authors": [
+        "Sheikh Riazuddin",
+        "Norann A. Zaghloul",
+        "Amr Al\u2010Saif",
+        "Lisa Davey",
+        "Bill H. Diplas"
+      ],
+      "doi": "https://doi.org/10.1016/j.ajhg.2009.12.001",
+      "is_seed": false,
+      "rank": 39,
+      "affinity_to_seed": 0.180921,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2083874491",
+      "label": "Mutations in LOXHD1, a Recessive-Deafness Locus, Cause Dominant Late-Onset Fuchs Corneal Dystrophy",
+      "short_label": "Riazuddin, 2012",
+      "year": 2012,
+      "cited_by_count": 167,
+      "authors": [
+        "S. Amer Riazuddin",
+        "D. S. Parker",
+        "Elyse J. McGlumphy",
+        "Edwin C. Oh",
+        "Benjamin W. Iliff"
+      ],
+      "doi": "https://doi.org/10.1016/j.ajhg.2012.01.013",
+      "is_seed": false,
+      "rank": 40,
+      "affinity_to_seed": 0.171841,
+      "community": 0
+    }
+  ],
+  "edges": [
+    {
+      "source": "https://openalex.org/W3100370153",
+      "target": "https://openalex.org/W4378576241",
+      "weight": 0.687833
+    },
+    {
+      "source": "https://openalex.org/W2051038429",
+      "target": "https://openalex.org/W2083874491",
+      "weight": 0.673953
+    },
+    {
+      "source": "https://openalex.org/W2051038429",
+      "target": "https://openalex.org/W2137262127",
+      "weight": 0.673475
+    },
+    {
+      "source": "https://openalex.org/W2030663973",
+      "target": "https://openalex.org/W2095525625",
+      "weight": 0.632712
+    },
+    {
+      "source": "https://openalex.org/W2083874491",
+      "target": "https://openalex.org/W2137262127",
+      "weight": 0.625645
+    },
+    {
+      "source": "https://openalex.org/W1679249983",
+      "target": "https://openalex.org/W4378576241",
+      "weight": 0.615351
+    },
+    {
+      "source": "https://openalex.org/W2095525625",
+      "target": "https://openalex.org/W3031329779",
+      "weight": 0.539926
+    },
+    {
+      "source": "https://openalex.org/W4378576241",
+      "target": "https://openalex.org/W4399738854",
+      "weight": 0.539567
+    },
+    {
+      "source": "https://openalex.org/W2811402375",
+      "target": "https://openalex.org/W2971337260",
+      "weight": 0.538039
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W2095525625",
+      "weight": 0.537207
+    },
+    {
+      "source": "https://openalex.org/W2811402375",
+      "target": "https://openalex.org/W3031329779",
+      "weight": 0.531002
+    },
+    {
+      "source": "https://openalex.org/W2095525625",
+      "target": "https://openalex.org/W3094717795",
+      "weight": 0.525757
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W2792242994",
+      "weight": 0.510858
+    },
+    {
+      "source": "https://openalex.org/W3031329779",
+      "target": "https://openalex.org/W4378576241",
+      "weight": 0.507857
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W2783862421",
+      "weight": 0.501386
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W3046046028",
+      "weight": 0.500667
+    },
+    {
+      "source": "https://openalex.org/W3046046028",
+      "target": "https://openalex.org/W3215248284",
+      "weight": 0.498463
+    },
+    {
+      "source": "https://openalex.org/W2030663973",
+      "target": "https://openalex.org/W3094717795",
+      "weight": 0.496106
+    },
+    {
+      "source": "https://openalex.org/W2030765653",
+      "target": "https://openalex.org/W2120919253",
+      "weight": 0.491026
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W2083874491",
+      "weight": 0.489444
+    },
+    {
+      "source": "https://openalex.org/W2095525625",
+      "target": "https://openalex.org/W2783862421",
+      "weight": 0.489123
+    },
+    {
+      "source": "https://openalex.org/W3100370153",
+      "target": "https://openalex.org/W4399738854",
+      "weight": 0.486489
+    },
+    {
+      "source": "https://openalex.org/W2030663973",
+      "target": "https://openalex.org/W3031329779",
+      "weight": 0.482182
+    },
+    {
+      "source": "https://openalex.org/W1679249983",
+      "target": "https://openalex.org/W4399738854",
+      "weight": 0.482065
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W3215248284",
+      "weight": 0.480041
+    },
+    {
+      "source": "https://openalex.org/W2971337260",
+      "target": "https://openalex.org/W4378576241",
+      "weight": 0.475941
+    },
+    {
+      "source": "https://openalex.org/W2792242994",
+      "target": "https://openalex.org/W3031329779",
+      "weight": 0.474301
+    },
+    {
+      "source": "https://openalex.org/W3031329779",
+      "target": "https://openalex.org/W4399738854",
+      "weight": 0.469739
+    },
+    {
+      "source": "https://openalex.org/W1679249983",
+      "target": "https://openalex.org/W2137262127",
+      "weight": 0.467876
+    },
+    {
+      "source": "https://openalex.org/W1679249983",
+      "target": "https://openalex.org/W3031329779",
+      "weight": 0.467022
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W3031329779",
+      "weight": 0.465829
+    },
+    {
+      "source": "https://openalex.org/W2783862421",
+      "target": "https://openalex.org/W3031329779",
+      "weight": 0.46505
+    },
+    {
+      "source": "https://openalex.org/W1679249983",
+      "target": "https://openalex.org/W2083874491",
+      "weight": 0.464827
+    },
+    {
+      "source": "https://openalex.org/W1679249983",
+      "target": "https://openalex.org/W2051038429",
+      "weight": 0.463923
+    },
+    {
+      "source": "https://openalex.org/W2095525625",
+      "target": "https://openalex.org/W2792242994",
+      "weight": 0.461674
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W3094717795",
+      "weight": 0.459028
+    },
+    {
+      "source": "https://openalex.org/W3094717795",
+      "target": "https://openalex.org/W4399738854",
+      "weight": 0.458957
+    },
+    {
+      "source": "https://openalex.org/W1984359015",
+      "target": "https://openalex.org/W2030663973",
+      "weight": 0.458076
+    },
+    {
+      "source": "https://openalex.org/W2095525625",
+      "target": "https://openalex.org/W4377091852",
+      "weight": 0.458063
+    },
+    {
+      "source": "https://openalex.org/W2030663973",
+      "target": "https://openalex.org/W4378576241",
+      "weight": 0.457678
+    },
+    {
+      "source": "https://openalex.org/W2095525625",
+      "target": "https://openalex.org/W4399738854",
+      "weight": 0.457581
+    },
+    {
+      "source": "https://openalex.org/W3031329779",
+      "target": "https://openalex.org/W4377091852",
+      "weight": 0.456407
+    },
+    {
+      "source": "https://openalex.org/W1679249983",
+      "target": "https://openalex.org/W1990604299",
+      "weight": 0.454293
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W2051038429",
+      "weight": 0.452202
+    },
+    {
+      "source": "https://openalex.org/W2030663973",
+      "target": "https://openalex.org/W2582255770",
+      "weight": 0.451185
+    },
+    {
+      "source": "https://openalex.org/W2083874491",
+      "target": "https://openalex.org/W4378576241",
+      "weight": 0.44715
+    },
+    {
+      "source": "https://openalex.org/W2083874491",
+      "target": "https://openalex.org/W2095525625",
+      "weight": 0.444148
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W2030663973",
+      "weight": 0.444092
+    },
+    {
+      "source": "https://openalex.org/W3046046028",
+      "target": "https://openalex.org/W4378576241",
+      "weight": 0.442953
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W2811402375",
+      "weight": 0.441263
+    },
+    {
+      "source": "https://openalex.org/W2083874491",
+      "target": "https://openalex.org/W4409199123",
+      "weight": 0.441162
+    },
+    {
+      "source": "https://openalex.org/W2030663973",
+      "target": "https://openalex.org/W3100370153",
+      "weight": 0.440706
+    },
+    {
+      "source": "https://openalex.org/W1984359015",
+      "target": "https://openalex.org/W2095525625",
+      "weight": 0.437927
+    },
+    {
+      "source": "https://openalex.org/W2095525625",
+      "target": "https://openalex.org/W2137262127",
+      "weight": 0.437715
+    },
+    {
+      "source": "https://openalex.org/W2051038429",
+      "target": "https://openalex.org/W2095525625",
+      "weight": 0.437168
+    },
+    {
+      "source": "https://openalex.org/W2030663973",
+      "target": "https://openalex.org/W2783862421",
+      "weight": 0.435131
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W2582255770",
+      "weight": 0.434503
+    },
+    {
+      "source": "https://openalex.org/W2792242994",
+      "target": "https://openalex.org/W3046046028",
+      "weight": 0.434116
+    },
+    {
+      "source": "https://openalex.org/W3031329779",
+      "target": "https://openalex.org/W3094717795",
+      "weight": 0.433419
+    },
+    {
+      "source": "https://openalex.org/W2811402375",
+      "target": "https://openalex.org/W3046046028",
+      "weight": 0.433166
+    },
+    {
+      "source": "https://openalex.org/W2030663973",
+      "target": "https://openalex.org/W2792242994",
+      "weight": 0.432156
+    },
+    {
+      "source": "https://openalex.org/W2083874491",
+      "target": "https://openalex.org/W2811402375",
+      "weight": 0.431796
+    },
+    {
+      "source": "https://openalex.org/W2582255770",
+      "target": "https://openalex.org/W3031329779",
+      "weight": 0.429123
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W4378576241",
+      "weight": 0.42904
+    },
+    {
+      "source": "https://openalex.org/W2582255770",
+      "target": "https://openalex.org/W2792242994",
+      "weight": 0.428665
+    },
+    {
+      "source": "https://openalex.org/W2095525625",
+      "target": "https://openalex.org/W3046046028",
+      "weight": 0.428488
+    },
+    {
+      "source": "https://openalex.org/W2783862421",
+      "target": "https://openalex.org/W3215248284",
+      "weight": 0.428326
+    },
+    {
+      "source": "https://openalex.org/W2971337260",
+      "target": "https://openalex.org/W3031329779",
+      "weight": 0.42796
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W2954883601",
+      "weight": 0.421528
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W3100370153",
+      "weight": 0.42151
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W4399738854",
+      "weight": 0.416426
+    },
+    {
+      "source": "https://openalex.org/W1984359015",
+      "target": "https://openalex.org/W3094717795",
+      "weight": 0.414926
+    },
+    {
+      "source": "https://openalex.org/W2051038429",
+      "target": "https://openalex.org/W2811402375",
+      "weight": 0.413949
+    },
+    {
+      "source": "https://openalex.org/W2030663973",
+      "target": "https://openalex.org/W2971337260",
+      "weight": 0.412319
+    },
+    {
+      "source": "https://openalex.org/W2083874491",
+      "target": "https://openalex.org/W4413006345",
+      "weight": 0.412195
+    },
+    {
+      "source": "https://openalex.org/W4378576241",
+      "target": "https://openalex.org/W4407939411",
+      "weight": 0.412155
+    },
+    {
+      "source": "https://openalex.org/W2083874491",
+      "target": "https://openalex.org/W3046046028",
+      "weight": 0.409477
+    },
+    {
+      "source": "https://openalex.org/W2137262127",
+      "target": "https://openalex.org/W4378576241",
+      "weight": 0.407875
+    },
+    {
+      "source": "https://openalex.org/W2051038429",
+      "target": "https://openalex.org/W4378576241",
+      "weight": 0.407068
+    },
+    {
+      "source": "https://openalex.org/W3031329779",
+      "target": "https://openalex.org/W4407939411",
+      "weight": 0.404461
+    },
+    {
+      "source": "https://openalex.org/W3046046028",
+      "target": "https://openalex.org/W4399738854",
+      "weight": 0.404327
+    },
+    {
+      "source": "https://openalex.org/W2030663973",
+      "target": "https://openalex.org/W4399738854",
+      "weight": 0.402444
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W4407939411",
+      "weight": 0.402369
+    },
+    {
+      "source": "https://openalex.org/W2582255770",
+      "target": "https://openalex.org/W3100370153",
+      "weight": 0.401721
+    },
+    {
+      "source": "https://openalex.org/W2971337260",
+      "target": "https://openalex.org/W3215248284",
+      "weight": 0.399798
+    },
+    {
+      "source": "https://openalex.org/W2783862421",
+      "target": "https://openalex.org/W3046046028",
+      "weight": 0.399459
+    },
+    {
+      "source": "https://openalex.org/W4399738854",
+      "target": "https://openalex.org/W4407939411",
+      "weight": 0.399455
+    },
+    {
+      "source": "https://openalex.org/W4399738854",
+      "target": "https://openalex.org/W4409833347",
+      "weight": 0.397778
+    },
+    {
+      "source": "https://openalex.org/W3215248284",
+      "target": "https://openalex.org/W4399738854",
+      "weight": 0.396855
+    },
+    {
+      "source": "https://openalex.org/W2051038429",
+      "target": "https://openalex.org/W3046046028",
+      "weight": 0.395681
+    },
+    {
+      "source": "https://openalex.org/W2783862421",
+      "target": "https://openalex.org/W4377091852",
+      "weight": 0.394605
+    },
+    {
+      "source": "https://openalex.org/W2030663973",
+      "target": "https://openalex.org/W4377091852",
+      "weight": 0.393498
+    },
+    {
+      "source": "https://openalex.org/W2095525625",
+      "target": "https://openalex.org/W4407939411",
+      "weight": 0.389583
+    },
+    {
+      "source": "https://openalex.org/W2811402375",
+      "target": "https://openalex.org/W4407939411",
+      "weight": 0.389453
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W3118244029",
+      "weight": 0.389027
+    },
+    {
+      "source": "https://openalex.org/W2582255770",
+      "target": "https://openalex.org/W2811402375",
+      "weight": 0.387141
+    },
+    {
+      "source": "https://openalex.org/W2137262127",
+      "target": "https://openalex.org/W3046046028",
+      "weight": 0.385698
+    },
+    {
+      "source": "https://openalex.org/W3046046028",
+      "target": "https://openalex.org/W3094717795",
+      "weight": 0.384944
+    },
+    {
+      "source": "https://openalex.org/W2783862421",
+      "target": "https://openalex.org/W2792242994",
+      "weight": 0.384536
+    },
+    {
+      "source": "https://openalex.org/W3100370153",
+      "target": "https://openalex.org/W4407939411",
+      "weight": 0.38403
+    },
+    {
+      "source": "https://openalex.org/W4378576241",
+      "target": "https://openalex.org/W4409833347",
+      "weight": 0.383868
+    },
+    {
+      "source": "https://openalex.org/W2030663973",
+      "target": "https://openalex.org/W3046046028",
+      "weight": 0.382751
+    },
+    {
+      "source": "https://openalex.org/W3215248284",
+      "target": "https://openalex.org/W4377091852",
+      "weight": 0.38083
+    },
+    {
+      "source": "https://openalex.org/W1679249983",
+      "target": "https://openalex.org/W4409199123",
+      "weight": 0.380357
+    },
+    {
+      "source": "https://openalex.org/W2030663973",
+      "target": "https://openalex.org/W3215248284",
+      "weight": 0.379749
+    },
+    {
+      "source": "https://openalex.org/W2582255770",
+      "target": "https://openalex.org/W3046046028",
+      "weight": 0.379109
+    },
+    {
+      "source": "https://openalex.org/W2954883601",
+      "target": "https://openalex.org/W3046046028",
+      "weight": 0.378453
+    },
+    {
+      "source": "https://openalex.org/W2792242994",
+      "target": "https://openalex.org/W3094717795",
+      "weight": 0.377848
+    },
+    {
+      "source": "https://openalex.org/W2783862421",
+      "target": "https://openalex.org/W3094717795",
+      "weight": 0.377818
+    },
+    {
+      "source": "https://openalex.org/W3046046028",
+      "target": "https://openalex.org/W3118244029",
+      "weight": 0.377801
+    },
+    {
+      "source": "https://openalex.org/W2095525625",
+      "target": "https://openalex.org/W4412686623",
+      "weight": 0.376834
+    },
+    {
+      "source": "https://openalex.org/W2030663973",
+      "target": "https://openalex.org/W2811402375",
+      "weight": 0.37546
+    },
+    {
+      "source": "https://openalex.org/W2083874491",
+      "target": "https://openalex.org/W3118244029",
+      "weight": 0.375439
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W4377091852",
+      "weight": 0.37475
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W2971337260",
+      "weight": 0.374161
+    },
+    {
+      "source": "https://openalex.org/W1679249983",
+      "target": "https://openalex.org/W2792242994",
+      "weight": 0.373649
+    },
+    {
+      "source": "https://openalex.org/W2792242994",
+      "target": "https://openalex.org/W4407939411",
+      "weight": 0.373511
+    },
+    {
+      "source": "https://openalex.org/W2792242994",
+      "target": "https://openalex.org/W3118244029",
+      "weight": 0.371823
+    },
+    {
+      "source": "https://openalex.org/W3215248284",
+      "target": "https://openalex.org/W4409199123",
+      "weight": 0.371059
+    },
+    {
+      "source": "https://openalex.org/W2783862421",
+      "target": "https://openalex.org/W4407939411",
+      "weight": 0.370826
+    },
+    {
+      "source": "https://openalex.org/W3046046028",
+      "target": "https://openalex.org/W4407939411",
+      "weight": 0.36989
+    },
+    {
+      "source": "https://openalex.org/W2954883601",
+      "target": "https://openalex.org/W3215248284",
+      "weight": 0.369729
+    },
+    {
+      "source": "https://openalex.org/W2954883601",
+      "target": "https://openalex.org/W4409199123",
+      "weight": 0.369727
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W4412686623",
+      "weight": 0.367119
+    },
+    {
+      "source": "https://openalex.org/W2954883601",
+      "target": "https://openalex.org/W3118244029",
+      "weight": 0.366619
+    },
+    {
+      "source": "https://openalex.org/W3215248284",
+      "target": "https://openalex.org/W4283689263",
+      "weight": 0.366469
+    },
+    {
+      "source": "https://openalex.org/W3215248284",
+      "target": "https://openalex.org/W4412686623",
+      "weight": 0.361078
+    },
+    {
+      "source": "https://openalex.org/W3046046028",
+      "target": "https://openalex.org/W4413006345",
+      "weight": 0.358154
+    },
+    {
+      "source": "https://openalex.org/W2792242994",
+      "target": "https://openalex.org/W4412686623",
+      "weight": 0.357912
+    },
+    {
+      "source": "https://openalex.org/W2137262127",
+      "target": "https://openalex.org/W4409199123",
+      "weight": 0.357142
+    },
+    {
+      "source": "https://openalex.org/W2783862421",
+      "target": "https://openalex.org/W4412686623",
+      "weight": 0.356882
+    },
+    {
+      "source": "https://openalex.org/W1984359015",
+      "target": "https://openalex.org/W4377091852",
+      "weight": 0.356872
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W4413006345",
+      "weight": 0.354881
+    },
+    {
+      "source": "https://openalex.org/W3031329779",
+      "target": "https://openalex.org/W4409833347",
+      "weight": 0.350225
+    },
+    {
+      "source": "https://openalex.org/W2792242994",
+      "target": "https://openalex.org/W4413006345",
+      "weight": 0.347865
+    },
+    {
+      "source": "https://openalex.org/W2811402375",
+      "target": "https://openalex.org/W4402418538",
+      "weight": 0.345862
+    },
+    {
+      "source": "https://openalex.org/W3046046028",
+      "target": "https://openalex.org/W4283689263",
+      "weight": 0.345157
+    },
+    {
+      "source": "https://openalex.org/W1679249983",
+      "target": "https://openalex.org/W4413683857",
+      "weight": 0.339843
+    },
+    {
+      "source": "https://openalex.org/W3031329779",
+      "target": "https://openalex.org/W4402418538",
+      "weight": 0.339367
+    },
+    {
+      "source": "https://openalex.org/W3215248284",
+      "target": "https://openalex.org/W4413006345",
+      "weight": 0.338718
+    },
+    {
+      "source": "https://openalex.org/W2811402375",
+      "target": "https://openalex.org/W4283689263",
+      "weight": 0.337163
+    },
+    {
+      "source": "https://openalex.org/W4378576241",
+      "target": "https://openalex.org/W4413683857",
+      "weight": 0.337089
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W4402536159",
+      "weight": 0.335556
+    },
+    {
+      "source": "https://openalex.org/W3046046028",
+      "target": "https://openalex.org/W4402418538",
+      "weight": 0.334702
+    },
+    {
+      "source": "https://openalex.org/W3215248284",
+      "target": "https://openalex.org/W4402418538",
+      "weight": 0.329667
+    },
+    {
+      "source": "https://openalex.org/W1984359015",
+      "target": "https://openalex.org/W3046046028",
+      "weight": 0.324955
+    },
+    {
+      "source": "https://openalex.org/W2792242994",
+      "target": "https://openalex.org/W4402536159",
+      "weight": 0.324167
+    },
+    {
+      "source": "https://openalex.org/W2783862421",
+      "target": "https://openalex.org/W4402536159",
+      "weight": 0.324136
+    },
+    {
+      "source": "https://openalex.org/W3046046028",
+      "target": "https://openalex.org/W4410397066",
+      "weight": 0.32345
+    },
+    {
+      "source": "https://openalex.org/W1679249983",
+      "target": "https://openalex.org/W4409833347",
+      "weight": 0.322621
+    },
+    {
+      "source": "https://openalex.org/W3031329779",
+      "target": "https://openalex.org/W4283689263",
+      "weight": 0.321128
+    },
+    {
+      "source": "https://openalex.org/W3215248284",
+      "target": "https://openalex.org/W4409833347",
+      "weight": 0.320606
+    },
+    {
+      "source": "https://openalex.org/W3046046028",
+      "target": "https://openalex.org/W4413683857",
+      "weight": 0.318827
+    },
+    {
+      "source": "https://openalex.org/W1965941046",
+      "target": "https://openalex.org/W3215248284",
+      "weight": 0.318122
+    },
+    {
+      "source": "https://openalex.org/W3215248284",
+      "target": "https://openalex.org/W4413683857",
+      "weight": 0.314959
+    },
+    {
+      "source": "https://openalex.org/W3100370153",
+      "target": "https://openalex.org/W4413683857",
+      "weight": 0.314925
+    },
+    {
+      "source": "https://openalex.org/W3215248284",
+      "target": "https://openalex.org/W4390752144",
+      "weight": 0.313333
+    },
+    {
+      "source": "https://openalex.org/W4402536159",
+      "target": "https://openalex.org/W4412686623",
+      "weight": 0.312565
+    },
+    {
+      "source": "https://openalex.org/W3215248284",
+      "target": "https://openalex.org/W4402536159",
+      "weight": 0.31128
+    },
+    {
+      "source": "https://openalex.org/W1990604299",
+      "target": "https://openalex.org/W2109436341",
+      "weight": 0.308852
+    },
+    {
+      "source": "https://openalex.org/W2109436341",
+      "target": "https://openalex.org/W3046046028",
+      "weight": 0.307149
+    },
+    {
+      "source": "https://openalex.org/W3215248284",
+      "target": "https://openalex.org/W4410397066",
+      "weight": 0.303906
+    },
+    {
+      "source": "https://openalex.org/W4402418538",
+      "target": "https://openalex.org/W4402536159",
+      "weight": 0.296845
+    },
+    {
+      "source": "https://openalex.org/W3215248284",
+      "target": "https://openalex.org/W4386055762",
+      "weight": 0.29532
+    },
+    {
+      "source": "https://openalex.org/W2792242994",
+      "target": "https://openalex.org/W4386055762",
+      "weight": 0.295217
+    },
+    {
+      "source": "https://openalex.org/W2783862421",
+      "target": "https://openalex.org/W4386055762",
+      "weight": 0.293839
+    },
+    {
+      "source": "https://openalex.org/W2109436341",
+      "target": "https://openalex.org/W3215248284",
+      "weight": 0.280303
+    },
+    {
+      "source": "https://openalex.org/W4283689263",
+      "target": "https://openalex.org/W4402418538",
+      "weight": 0.24891
+    },
+    {
+      "source": "https://openalex.org/W2120919253",
+      "target": "https://openalex.org/W2430389303",
+      "weight": 0.146667
+    },
+    {
+      "source": "https://openalex.org/W2430389303",
+      "target": "https://openalex.org/W4410397066",
+      "weight": 0.119048
+    },
+    {
+      "source": "https://openalex.org/W2023212113",
+      "target": "https://openalex.org/W2120919253",
+      "weight": 0.11866
+    },
+    {
+      "source": "https://openalex.org/W2030765653",
+      "target": "https://openalex.org/W2430389303",
+      "weight": 0.118627
+    },
+    {
+      "source": "https://openalex.org/W2120919253",
+      "target": "https://openalex.org/W4410397066",
+      "weight": 0.116667
+    },
+    {
+      "source": "https://openalex.org/W1679249983",
+      "target": "https://openalex.org/W2120919253",
+      "weight": 0.1125
+    },
+    {
+      "source": "https://openalex.org/W2023212113",
+      "target": "https://openalex.org/W2030765653",
+      "weight": 0.1125
+    },
+    {
+      "source": "https://openalex.org/W1679249983",
+      "target": "https://openalex.org/W2023212113",
+      "weight": 0.109818
+    },
+    {
+      "source": "https://openalex.org/W2023212113",
+      "target": "https://openalex.org/W2430389303",
+      "weight": 0.108741
+    },
+    {
+      "source": "https://openalex.org/W2030765653",
+      "target": "https://openalex.org/W4410397066",
+      "weight": 0.107143
+    },
+    {
+      "source": "https://openalex.org/W1679249983",
+      "target": "https://openalex.org/W2030765653",
+      "weight": 0.105556
+    },
+    {
+      "source": "https://openalex.org/W1679249983",
+      "target": "https://openalex.org/W2430389303",
+      "weight": 0.101316
+    },
+    {
+      "source": "https://openalex.org/W2023212113",
+      "target": "https://openalex.org/W4378576241",
+      "weight": 0.095429
+    },
+    {
+      "source": "https://openalex.org/W2095525625",
+      "target": "https://openalex.org/W4390752144",
+      "weight": 0.088286
+    },
+    {
+      "source": "https://openalex.org/W4386055762",
+      "target": "https://openalex.org/W4390752144",
+      "weight": 0.088268
+    },
+    {
+      "source": "https://openalex.org/W4390752144",
+      "target": "https://openalex.org/W4399738854",
+      "weight": 0.087
+    },
+    {
+      "source": "https://openalex.org/W2030765653",
+      "target": "https://openalex.org/W4390752144",
+      "weight": 0.086667
+    },
+    {
+      "source": "https://openalex.org/W1965941046",
+      "target": "https://openalex.org/W2023212113",
+      "weight": 0.085417
+    },
+    {
+      "source": "https://openalex.org/W2023212113",
+      "target": "https://openalex.org/W4386055762",
+      "weight": 0.081891
+    },
+    {
+      "source": "https://openalex.org/W1965941046",
+      "target": "https://openalex.org/W4413683857",
+      "weight": 0.079101
+    },
+    {
+      "source": "https://openalex.org/W1965941046",
+      "target": "https://openalex.org/W2430389303",
+      "weight": 0.076696
+    },
+    {
+      "source": "https://openalex.org/W1965941046",
+      "target": "https://openalex.org/W4283689263",
+      "weight": 0.073333
+    },
+    {
+      "source": "https://openalex.org/W2109436341",
+      "target": "https://openalex.org/W2811402375",
+      "weight": 0.068333
+    },
+    {
+      "source": "https://openalex.org/W2109436341",
+      "target": "https://openalex.org/W2971337260",
+      "weight": 0.066098
+    }
+  ],
+  "metadata": {
+    "seed_title": "Comparison of TCF4 repeat expansion length in corneal endothelium and leukocytes of patients with Fuchs endothelial corneal dystrophy",
+    "node_count": 41,
+    "edge_count": 192,
+    "bibliography_overlap": {
+      "matched": 15,
+      "target": 40,
+      "recall": 0.375
+    }
+  }
+}

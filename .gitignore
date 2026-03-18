@@ -1,0 +1,12 @@
+# Caches
+data/cache/
+__pycache__/
+
+# OS files
+.DS_Store
+
+# Claude Code
+.claude/
+
+# Exemplar constraints (internal tuning)
+data/exemplar_constraints.json

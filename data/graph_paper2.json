@@ -1,0 +1,1565 @@
+{
+  "seed_id": "https://openalex.org/W2775795482",
+  "nodes": [
+    {
+      "id": "https://openalex.org/W2775795482",
+      "label": "Synthetic transcription elongation factors license transcription across repressive chromatin",
+      "short_label": "Erwin, 2017",
+      "year": 2017,
+      "cited_by_count": 140,
+      "authors": [
+        "Graham S. Erwin",
+        "Matthew P. Grieshop",
+        "Asfa Ali",
+        "Jun Qi",
+        "Matthew A. Lawlor"
+      ],
+      "doi": "https://doi.org/10.1126/science.aan6414",
+      "is_seed": true,
+      "rank": 0,
+      "affinity_to_seed": 1.0,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2064210252",
+      "label": "Promoter-proximal pausing of RNA polymerase II: emerging roles in metazoans",
+      "short_label": "Adelman, 2012",
+      "year": 2012,
+      "cited_by_count": 1212,
+      "authors": [
+        "Karen Adelman",
+        "John T. Lis"
+      ],
+      "doi": "https://doi.org/10.1038/nrg3293",
+      "is_seed": false,
+      "rank": 1,
+      "affinity_to_seed": 0.314221,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2165710552",
+      "label": "The super elongation complex (SEC) family in transcriptional control",
+      "short_label": "Luo, 2012",
+      "year": 2012,
+      "cited_by_count": 387,
+      "authors": [
+        "Zhuojuan Luo",
+        "Chengqi Lin",
+        "Ali Shilatifard"
+      ],
+      "doi": "https://doi.org/10.1038/nrm3417",
+      "is_seed": false,
+      "rank": 2,
+      "affinity_to_seed": 0.297004,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W1973462980",
+      "label": "Recruitment of P-TEFb for Stimulation of Transcriptional Elongation by the Bromodomain Protein Brd4",
+      "short_label": "Yang, 2005",
+      "year": 2005,
+      "cited_by_count": 1120,
+      "authors": [
+        "Zhiyuan Yang",
+        "Jasper H. N. Yik",
+        "Ruichuan Chen",
+        "Nanhai He",
+        "Moon Kyoo Jang"
+      ],
+      "doi": "https://doi.org/10.1016/j.molcel.2005.06.029",
+      "is_seed": false,
+      "rank": 3,
+      "affinity_to_seed": 0.291916,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W3022823009",
+      "label": "RNA Polymerase II Elongation Control",
+      "short_label": "Zhou, 2012",
+      "year": 2012,
+      "cited_by_count": 570,
+      "authors": [
+        "Qiang Zhou",
+        "Tiandao Li",
+        "David H. Price"
+      ],
+      "doi": "https://doi.org/10.1146/annurev-biochem-052610-095910",
+      "is_seed": false,
+      "rank": 4,
+      "affinity_to_seed": 0.282603,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2101835520",
+      "label": "DSIF, the Paf1 complex, and Tat-SF1 have nonredundant, cooperative roles in RNA polymerase II elongation",
+      "short_label": "Chen, 2009",
+      "year": 2009,
+      "cited_by_count": 125,
+      "authors": [
+        "Yexi Chen",
+        "Yuki Yamaguchi",
+        "Yuta Tsugeno",
+        "Junichi Yamamoto",
+        "Tomoko Yamada"
+      ],
+      "doi": "https://doi.org/10.1101/gad.1834709",
+      "is_seed": false,
+      "rank": 5,
+      "affinity_to_seed": 0.325167,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2985591769",
+      "label": "Dose-dependent activation of gene expression is achieved using CRISPR and small molecules that recruit endogenous chromatin machinery",
+      "short_label": "Chiarella, 2019",
+      "year": 2019,
+      "cited_by_count": 82,
+      "authors": [
+        "Anna M. Chiarella",
+        "Kyle V. Butler",
+        "Berkley E. Gryder",
+        "Dongbo Lu",
+        "Tiffany A. Wang"
+      ],
+      "doi": "https://doi.org/10.1038/s41587-019-0296-7",
+      "is_seed": false,
+      "rank": 6,
+      "affinity_to_seed": 0.273095,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4221131867",
+      "label": "Transcription Elongation Factors in Health and Disease",
+      "short_label": "Dabas, 2022",
+      "year": 2022,
+      "cited_by_count": 1,
+      "authors": [
+        "Preeti Dabas"
+      ],
+      "doi": "https://doi.org/10.5772/intechopen.103013",
+      "is_seed": false,
+      "rank": 7,
+      "affinity_to_seed": 0.271216,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2598811737",
+      "label": "Pause &amp; go: from the discovery of RNA polymerase pausing to its functional implications",
+      "short_label": "Mayer, 2017",
+      "year": 2017,
+      "cited_by_count": 128,
+      "authors": [
+        "Andreas Mayer",
+        "Heather M Landry",
+        "L. Stirling Churchman"
+      ],
+      "doi": "https://doi.org/10.1016/j.ceb.2017.03.002",
+      "is_seed": false,
+      "rank": 8,
+      "affinity_to_seed": 0.265998,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2044375974",
+      "label": "R-loops Associated with Triplet Repeat Expansions Promote Gene Silencing in Friedreich Ataxia and Fragile X Syndrome",
+      "short_label": "Groh, 2014",
+      "year": 2014,
+      "cited_by_count": 351,
+      "authors": [
+        "Matthias F. Groh",
+        "Michele MP Lufino",
+        "Richard Wade\u2010Martins",
+        "Natalia Gromak"
+      ],
+      "doi": "https://doi.org/10.1371/journal.pgen.1004318",
+      "is_seed": false,
+      "rank": 9,
+      "affinity_to_seed": 0.261936,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2884604777",
+      "label": "RNA-Dependent Epigenetic Silencing Directs Transcriptional Downregulation Caused by Intronic Repeat Expansions",
+      "short_label": "Eimer, 2018",
+      "year": 2018,
+      "cited_by_count": 33,
+      "authors": [
+        "Hannes Eimer",
+        "Sridevi Sureshkumar",
+        "Avilash Singh Yadav",
+        "Calvin A. Kraupner-Taylor",
+        "Champa Bandaranayake"
+      ],
+      "doi": "https://doi.org/10.1016/j.cell.2018.06.044",
+      "is_seed": false,
+      "rank": 10,
+      "affinity_to_seed": 0.259364,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2555285448",
+      "label": "Synthetic genome readers target clustered binding sites across diverse chromatin states",
+      "short_label": "Erwin, 2016",
+      "year": 2016,
+      "cited_by_count": 24,
+      "authors": [
+        "Graham S. Erwin",
+        "Matthew P. Grieshop",
+        "Devesh Bhimsaria",
+        "J. Truman",
+        "Jos\u00e9 A. Rodr\u00edguez\u2010Mart\u00ednez"
+      ],
+      "doi": "https://doi.org/10.1073/pnas.1604847113",
+      "is_seed": false,
+      "rank": 11,
+      "affinity_to_seed": 0.257706,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2021252085",
+      "label": "Transcription regulation during stable elongation by a reversible halt of RNA polymerase II",
+      "short_label": "Kaminski, 2014",
+      "year": 2014,
+      "cited_by_count": 1,
+      "authors": [
+        "Tim Kaminski",
+        "Jan Peter Siebrasse",
+        "Ulrich Kubitscheck"
+      ],
+      "doi": "https://doi.org/10.1091/mbc.e14-02-0755",
+      "is_seed": false,
+      "rank": 12,
+      "affinity_to_seed": 0.305965,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2888537731",
+      "label": "Structure of activated transcription complex Pol II\u2013DSIF\u2013PAF\u2013SPT6",
+      "short_label": "Vos, 2018",
+      "year": 2018,
+      "cited_by_count": 468,
+      "authors": [
+        "Seychelle M. Vos",
+        "Lucas Farnung",
+        "Marc Boehning",
+        "Christoph Wigge",
+        "A. Linden"
+      ],
+      "doi": "https://doi.org/10.1038/s41586-018-0440-4",
+      "is_seed": false,
+      "rank": 13,
+      "affinity_to_seed": 0.303842,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2803582853",
+      "label": "Synthetic transcription factors for cell fate reprogramming",
+      "short_label": "Black, 2018",
+      "year": 2018,
+      "cited_by_count": 26,
+      "authors": [
+        "Joshua B. Black",
+        "Charles A. Gersbach"
+      ],
+      "doi": "https://doi.org/10.1016/j.gde.2018.05.001",
+      "is_seed": false,
+      "rank": 14,
+      "affinity_to_seed": 0.252923,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4385295851",
+      "label": "Rewiring cancer drivers to activate apoptosis",
+      "short_label": "Gourisankar, 2023",
+      "year": 2023,
+      "cited_by_count": 151,
+      "authors": [
+        "Sai Gourisankar",
+        "A. Krokhotin",
+        "Wenzhi Ji",
+        "Xiaofan Liu",
+        "Chiung-Ying Chang"
+      ],
+      "doi": "https://doi.org/10.1038/s41586-023-06348-2",
+      "is_seed": false,
+      "rank": 15,
+      "affinity_to_seed": 0.252378,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4311844228",
+      "label": "Rewiring Cancer Drivers to Activate Apoptosis",
+      "short_label": "Gourisankar, 2022",
+      "year": 2022,
+      "cited_by_count": 8,
+      "authors": [
+        "Sai Gourisankar",
+        "A. Krokhotin",
+        "Wenzhi Ji",
+        "Xiaofan Liu",
+        "Chiung-Ying Chang"
+      ],
+      "doi": "https://doi.org/10.1101/2022.12.04.517548",
+      "is_seed": false,
+      "rank": 16,
+      "affinity_to_seed": 0.247472,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2159704524",
+      "label": "Controlling gene networks and cell fate with precision-targeted DNA-binding proteins and small-molecule-based genome readers",
+      "short_label": "Eguchi, 2014",
+      "year": 2014,
+      "cited_by_count": 20,
+      "authors": [
+        "Asuka Eguchi",
+        "Garrett O. Lee",
+        "Fangping Wan",
+        "Graham S. Erwin",
+        "Aseem Z. Ansari"
+      ],
+      "doi": "https://doi.org/10.1042/bj20140400",
+      "is_seed": false,
+      "rank": 17,
+      "affinity_to_seed": 0.246426,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4388251435",
+      "label": "Small-molecule tools for YEATS domain proteins",
+      "short_label": "Erb, 2023",
+      "year": 2023,
+      "cited_by_count": 8,
+      "authors": [
+        "Michael A. Erb"
+      ],
+      "doi": "https://doi.org/10.1016/j.cbpa.2023.102404",
+      "is_seed": false,
+      "rank": 18,
+      "affinity_to_seed": 0.242635,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4307496535",
+      "label": "Targeting MYC with modular synthetic transcriptional repressors derived from bHLH DNA-binding domains",
+      "short_label": "Speltz, 2022",
+      "year": 2022,
+      "cited_by_count": 32,
+      "authors": [
+        "Thomas E. Speltz",
+        "Z. Qiao",
+        "Colin Swenson",
+        "Xianghang Shangguan",
+        "John S. Coukos"
+      ],
+      "doi": "https://doi.org/10.1038/s41587-022-01504-x",
+      "is_seed": false,
+      "rank": 19,
+      "affinity_to_seed": 0.241362,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2158042012",
+      "label": "Specificity landscapes of DNA binding molecules elucidate biological function",
+      "short_label": "Carlson, 2010",
+      "year": 2010,
+      "cited_by_count": 102,
+      "authors": [
+        "Clayton D. Carlson",
+        "Christopher L. Warren",
+        "Karl E. Hauschild",
+        "Mary Szatkowski Ozers",
+        "Naveeda Qadir"
+      ],
+      "doi": "https://doi.org/10.1073/pnas.0914023107",
+      "is_seed": false,
+      "rank": 20,
+      "affinity_to_seed": 0.240452,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W1967120946",
+      "label": "DNA sequence-specific polyamides alleviate transcription inhibition associated with long GAA\u00b7TTC repeats in Friedreich's ataxia",
+      "short_label": "Burnett, 2006",
+      "year": 2006,
+      "cited_by_count": 136,
+      "authors": [
+        "Ryan Burnett",
+        "Christian Melander",
+        "James W. Puckett",
+        "Leslie Spitz Son",
+        "Robert D. Wells"
+      ],
+      "doi": "https://doi.org/10.1073/pnas.0604939103",
+      "is_seed": false,
+      "rank": 21,
+      "affinity_to_seed": 0.240421,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2142275018",
+      "label": "Epigenetic therapy for <scp>F</scp>riedreich ataxia",
+      "short_label": "Soragni, 2014",
+      "year": 2014,
+      "cited_by_count": 145,
+      "authors": [
+        "Elisabetta Soragni",
+        "Wenyan Miao",
+        "Marco Iudicello",
+        "David B. Jacoby",
+        "Stefania De Mercanti"
+      ],
+      "doi": "https://doi.org/10.1002/ana.24260",
+      "is_seed": false,
+      "rank": 22,
+      "affinity_to_seed": 0.23896,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W3163521454",
+      "label": "Taming transcription factors with TRAFTACs",
+      "short_label": "Ng, 2021",
+      "year": 2021,
+      "cited_by_count": 12,
+      "authors": [
+        "Christine S.C. Ng",
+        "Steven M. Banik"
+      ],
+      "doi": "https://doi.org/10.1016/j.chembiol.2021.04.016",
+      "is_seed": false,
+      "rank": 23,
+      "affinity_to_seed": 0.237778,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2560386047",
+      "label": "Reprogramming cell fate with a genome-scale library of artificial transcription factors",
+      "short_label": "Eguchi, 2016",
+      "year": 2016,
+      "cited_by_count": 30,
+      "authors": [
+        "Asuka Eguchi",
+        "Matthew J. Wleklinski",
+        "Mackenzie C. Spurgat",
+        "Evan A. Heiderscheit",
+        "Anna S. Kropornicka"
+      ],
+      "doi": "https://doi.org/10.1073/pnas.1611142114",
+      "is_seed": false,
+      "rank": 24,
+      "affinity_to_seed": 0.237183,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2790869133",
+      "label": "Reprogramming cell fate with artificial transcription factors",
+      "short_label": "Heiderscheit, 2018",
+      "year": 2018,
+      "cited_by_count": 17,
+      "authors": [
+        "Evan A. Heiderscheit",
+        "Asuka Eguchi",
+        "Mackenzie C. Spurgat",
+        "Aseem Z. Ansari"
+      ],
+      "doi": "https://doi.org/10.1002/1873-3468.12993",
+      "is_seed": false,
+      "rank": 25,
+      "affinity_to_seed": 0.237158,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4413100879",
+      "label": "Chemical Control of Genes: Synthetic Genome Readers and Gene Regulators",
+      "short_label": "Ansari, 2025",
+      "year": 2025,
+      "cited_by_count": 1,
+      "authors": [
+        "Aseem Z. Ansari",
+        "Ashraf Mohammed",
+        "A. Achari",
+        "Adithi Danda",
+        "Steven J. Philips"
+      ],
+      "doi": "https://doi.org/10.1021/acs.chemrev.5c00112",
+      "is_seed": false,
+      "rank": 26,
+      "affinity_to_seed": 0.235505,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2804849762",
+      "label": "Biomimetic Artificial Epigenetic Code for Targeted Acetylation of Histones",
+      "short_label": "Taniguchi, 2018",
+      "year": 2018,
+      "cited_by_count": 43,
+      "authors": [
+        "Junichi Taniguchi",
+        "Yihong Feng",
+        "Ganesh N. Pandian",
+        "Fumitaka Hashiya",
+        "T. Hidaka"
+      ],
+      "doi": "https://doi.org/10.1021/jacs.8b01518",
+      "is_seed": false,
+      "rank": 27,
+      "affinity_to_seed": 0.235365,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2096016231",
+      "label": "In Vivo Requirement of the RNA Polymerase II Elongation Factor Elongin A for Proper Gene Expression and Development",
+      "short_label": "Gerber, 2004",
+      "year": 2004,
+      "cited_by_count": 38,
+      "authors": [
+        "Mark A. Gerber",
+        "Joel C. Eissenberg",
+        "Stephanie E. Kong",
+        "Kristen Tenney",
+        "Joan Conaway"
+      ],
+      "doi": "https://doi.org/10.1128/mcb.24.22.9911-9919.2004",
+      "is_seed": false,
+      "rank": 28,
+      "affinity_to_seed": 0.285119,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2247278173",
+      "label": "Expanded GAA repeats impede transcription elongation through the<i>FXN</i>gene and induce transcriptional silencing that is restricted to the<i>FXN</i>locus",
+      "short_label": "Li, 2015",
+      "year": 2015,
+      "cited_by_count": 70,
+      "authors": [
+        "Yanjie Li",
+        "Yue Lu",
+        "Urszula Polak",
+        "Kevin Lin",
+        "Jianjun Shen"
+      ],
+      "doi": "https://doi.org/10.1093/hmg/ddv397",
+      "is_seed": false,
+      "rank": 29,
+      "affinity_to_seed": 0.233759,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2570462922",
+      "label": "Genomic targeting of epigenetic probes using a chemically tailored Cas9 system",
+      "short_label": "Liszczak, 2017",
+      "year": 2017,
+      "cited_by_count": 48,
+      "authors": [
+        "Glen Liszczak",
+        "Zachary Z. Brown",
+        "Samuel H. Kim",
+        "Rob Oslund",
+        "Yael David"
+      ],
+      "doi": "https://doi.org/10.1073/pnas.1615723114",
+      "is_seed": false,
+      "rank": 30,
+      "affinity_to_seed": 0.232639,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W3115265383",
+      "label": "Single position substitution of hairpin pyrrole-imidazole polyamides imparts distinct DNA-binding profiles across the human genome",
+      "short_label": "Finn, 2020",
+      "year": 2020,
+      "cited_by_count": 9,
+      "authors": [
+        "Paul B. Finn",
+        "Devesh Bhimsaria",
+        "Asfa Ali",
+        "Asuka Eguchi",
+        "Aseem Z. Ansari"
+      ],
+      "doi": "https://doi.org/10.1371/journal.pone.0243905",
+      "is_seed": false,
+      "rank": 31,
+      "affinity_to_seed": 0.227281,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2037347440",
+      "label": "Repeat-induced epigenetic changes in intron 1 of the frataxin gene and its consequences in Friedreich ataxia",
+      "short_label": "Greene, 2007",
+      "year": 2007,
+      "cited_by_count": 207,
+      "authors": [
+        "Erick Greene",
+        "Lata Mahishi",
+        "Ali Entezam",
+        "Daman Kumari",
+        "Karen Usdin"
+      ],
+      "doi": "https://doi.org/10.1093/nar/gkm271",
+      "is_seed": false,
+      "rank": 32,
+      "affinity_to_seed": 0.225667,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2169200662",
+      "label": "Mapping Polyamide\u2013DNA Interactions in Human Cells Reveals a New Design Strategy for Effective Targeting of Genomic Sites",
+      "short_label": "Erwin, 2014",
+      "year": 2014,
+      "cited_by_count": 38,
+      "authors": [
+        "Graham S. Erwin",
+        "Devesh Bhimsaria",
+        "Asuka Eguchi",
+        "Aseem Z. Ansari"
+      ],
+      "doi": "https://doi.org/10.1002/anie.201405497",
+      "is_seed": false,
+      "rank": 33,
+      "affinity_to_seed": 0.220412,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W1798173089",
+      "label": "Long intronic GAA repeats causing Friedreich ataxia impede transcription elongation",
+      "short_label": "Punga, 2010",
+      "year": 2010,
+      "cited_by_count": 125,
+      "authors": [
+        "Tanel Punga",
+        "Marc B\u00fchler"
+      ],
+      "doi": "https://doi.org/10.1002/emmm.201000064",
+      "is_seed": false,
+      "rank": 34,
+      "affinity_to_seed": 0.231678,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W3119843337",
+      "label": "Methylated and unmethylated epialleles support variegated epigenetic silencing in Friedreich ataxia",
+      "short_label": "Rodden, 2020",
+      "year": 2020,
+      "cited_by_count": 45,
+      "authors": [
+        "Layne N. Rodden",
+        "Yogesh K. Chutake",
+        "Kaitlyn M. Gilliam",
+        "Christina Lam",
+        "Elisabetta Soragni"
+      ],
+      "doi": "https://doi.org/10.1093/hmg/ddaa267",
+      "is_seed": false,
+      "rank": 35,
+      "affinity_to_seed": 0.216003,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4220797687",
+      "label": "DNA methylation in Friedreich ataxia silences expression of frataxin isoform E",
+      "short_label": "Rodden, 2022",
+      "year": 2022,
+      "cited_by_count": 15,
+      "authors": [
+        "Layne N. Rodden",
+        "Kaitlyn M. Gilliam",
+        "Christina Lam",
+        "Teerapat Rojsajjakul",
+        "Clementina Mesaros"
+      ],
+      "doi": "https://doi.org/10.1038/s41598-022-09002-5",
+      "is_seed": false,
+      "rank": 36,
+      "affinity_to_seed": 0.198068,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2086949060",
+      "label": "A Highly Purified RNA Polymerase II Elongation Control System",
+      "short_label": "Renner, 2001",
+      "year": 2001,
+      "cited_by_count": 185,
+      "authors": [
+        "Dan B. Renner",
+        "Yuki Yamaguchi",
+        "Tadashi Wada",
+        "Hiroshi Handa",
+        "David H. Price"
+      ],
+      "doi": "https://doi.org/10.1074/jbc.m104967200",
+      "is_seed": false,
+      "rank": 37,
+      "affinity_to_seed": 0.255357,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2507874699",
+      "label": "O-GlcNAcase Is an RNA Polymerase II Elongation Factor Coupled to Pausing Factors SPT5 and TIF1\u03b2",
+      "short_label": "Resto, 2016",
+      "year": 2016,
+      "cited_by_count": 42,
+      "authors": [
+        "Melissa Resto",
+        "Bong-Hyun Kim",
+        "Alfonso G. Fernandez",
+        "Brian J. Abraham",
+        "Keji Zhao"
+      ],
+      "doi": "https://doi.org/10.1074/jbc.m116.751420",
+      "is_seed": false,
+      "rank": 38,
+      "affinity_to_seed": 0.262409,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W2013824955",
+      "label": "DSIF and NELF Interact with RNA Polymerase II Elongation Complex and HIV-1 Tat Stimulates P-TEFb-mediated Phosphorylation of RNA Polymerase II and DSIF during Transcription Elongation",
+      "short_label": "Ping, 2001",
+      "year": 2001,
+      "cited_by_count": 203,
+      "authors": [
+        "Yueh\u2010Hsin Ping",
+        "Tariq M. Rana"
+      ],
+      "doi": "https://doi.org/10.1074/jbc.m006130200",
+      "is_seed": false,
+      "rank": 39,
+      "affinity_to_seed": 0.253556,
+      "community": 0
+    },
+    {
+      "id": "https://openalex.org/W4392650143",
+      "label": "Using synthetic genome readers/regulators to interrogate chromatin processes: A brief review",
+      "short_label": "Philips, 2024",
+      "year": 2024,
+      "cited_by_count": 3,
+      "authors": [
+        "Steven J. Philips",
+        "Adithi Danda",
+        "Aseem Z. Ansari"
+      ],
+      "doi": "https://doi.org/10.1016/j.ymeth.2024.03.001",
+      "is_seed": false,
+      "rank": 40,
+      "affinity_to_seed": 0.223407,
+      "community": 0
+    }
+  ],
+  "edges": [
+    {
+      "source": "https://openalex.org/W2101835520",
+      "target": "https://openalex.org/W2888537731",
+      "weight": 0.688109
+    },
+    {
+      "source": "https://openalex.org/W3119843337",
+      "target": "https://openalex.org/W4220797687",
+      "weight": 0.60218
+    },
+    {
+      "source": "https://openalex.org/W2169200662",
+      "target": "https://openalex.org/W2555285448",
+      "weight": 0.550443
+    },
+    {
+      "source": "https://openalex.org/W2555285448",
+      "target": "https://openalex.org/W3115265383",
+      "weight": 0.544597
+    },
+    {
+      "source": "https://openalex.org/W2037347440",
+      "target": "https://openalex.org/W3119843337",
+      "weight": 0.540995
+    },
+    {
+      "source": "https://openalex.org/W2037347440",
+      "target": "https://openalex.org/W2247278173",
+      "weight": 0.539607
+    },
+    {
+      "source": "https://openalex.org/W1798173089",
+      "target": "https://openalex.org/W2247278173",
+      "weight": 0.519767
+    },
+    {
+      "source": "https://openalex.org/W2169200662",
+      "target": "https://openalex.org/W3115265383",
+      "weight": 0.50786
+    },
+    {
+      "source": "https://openalex.org/W1798173089",
+      "target": "https://openalex.org/W2037347440",
+      "weight": 0.505714
+    },
+    {
+      "source": "https://openalex.org/W2570462922",
+      "target": "https://openalex.org/W2985591769",
+      "weight": 0.500267
+    },
+    {
+      "source": "https://openalex.org/W2158042012",
+      "target": "https://openalex.org/W2169200662",
+      "weight": 0.498615
+    },
+    {
+      "source": "https://openalex.org/W2142275018",
+      "target": "https://openalex.org/W3119843337",
+      "weight": 0.496259
+    },
+    {
+      "source": "https://openalex.org/W2142275018",
+      "target": "https://openalex.org/W2247278173",
+      "weight": 0.491527
+    },
+    {
+      "source": "https://openalex.org/W2037347440",
+      "target": "https://openalex.org/W2142275018",
+      "weight": 0.48645
+    },
+    {
+      "source": "https://openalex.org/W2560386047",
+      "target": "https://openalex.org/W2790869133",
+      "weight": 0.483378
+    },
+    {
+      "source": "https://openalex.org/W2044375974",
+      "target": "https://openalex.org/W2247278173",
+      "weight": 0.478051
+    },
+    {
+      "source": "https://openalex.org/W2159704524",
+      "target": "https://openalex.org/W2560386047",
+      "weight": 0.477458
+    },
+    {
+      "source": "https://openalex.org/W2158042012",
+      "target": "https://openalex.org/W2555285448",
+      "weight": 0.476932
+    },
+    {
+      "source": "https://openalex.org/W1798173089",
+      "target": "https://openalex.org/W2044375974",
+      "weight": 0.471951
+    },
+    {
+      "source": "https://openalex.org/W2037347440",
+      "target": "https://openalex.org/W4220797687",
+      "weight": 0.466236
+    },
+    {
+      "source": "https://openalex.org/W2247278173",
+      "target": "https://openalex.org/W3119843337",
+      "weight": 0.462679
+    },
+    {
+      "source": "https://openalex.org/W2159704524",
+      "target": "https://openalex.org/W2790869133",
+      "weight": 0.459059
+    },
+    {
+      "source": "https://openalex.org/W2555285448",
+      "target": "https://openalex.org/W4392650143",
+      "weight": 0.453236
+    },
+    {
+      "source": "https://openalex.org/W1798173089",
+      "target": "https://openalex.org/W1967120946",
+      "weight": 0.443848
+    },
+    {
+      "source": "https://openalex.org/W2064210252",
+      "target": "https://openalex.org/W2598811737",
+      "weight": 0.443019
+    },
+    {
+      "source": "https://openalex.org/W3115265383",
+      "target": "https://openalex.org/W4392650143",
+      "weight": 0.435606
+    },
+    {
+      "source": "https://openalex.org/W2560386047",
+      "target": "https://openalex.org/W2803582853",
+      "weight": 0.434333
+    },
+    {
+      "source": "https://openalex.org/W2142275018",
+      "target": "https://openalex.org/W4220797687",
+      "weight": 0.432194
+    },
+    {
+      "source": "https://openalex.org/W2101835520",
+      "target": "https://openalex.org/W3022823009",
+      "weight": 0.430544
+    },
+    {
+      "source": "https://openalex.org/W2158042012",
+      "target": "https://openalex.org/W3115265383",
+      "weight": 0.428407
+    },
+    {
+      "source": "https://openalex.org/W2037347440",
+      "target": "https://openalex.org/W2044375974",
+      "weight": 0.423914
+    },
+    {
+      "source": "https://openalex.org/W2247278173",
+      "target": "https://openalex.org/W4220797687",
+      "weight": 0.417256
+    },
+    {
+      "source": "https://openalex.org/W2064210252",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.41457
+    },
+    {
+      "source": "https://openalex.org/W1798173089",
+      "target": "https://openalex.org/W3119843337",
+      "weight": 0.413524
+    },
+    {
+      "source": "https://openalex.org/W2086949060",
+      "target": "https://openalex.org/W3022823009",
+      "weight": 0.412535
+    },
+    {
+      "source": "https://openalex.org/W2013824955",
+      "target": "https://openalex.org/W2086949060",
+      "weight": 0.407764
+    },
+    {
+      "source": "https://openalex.org/W2165710552",
+      "target": "https://openalex.org/W3022823009",
+      "weight": 0.407378
+    },
+    {
+      "source": "https://openalex.org/W1798173089",
+      "target": "https://openalex.org/W4220797687",
+      "weight": 0.406535
+    },
+    {
+      "source": "https://openalex.org/W2064210252",
+      "target": "https://openalex.org/W2888537731",
+      "weight": 0.4047
+    },
+    {
+      "source": "https://openalex.org/W1973462980",
+      "target": "https://openalex.org/W2165710552",
+      "weight": 0.403125
+    },
+    {
+      "source": "https://openalex.org/W2165710552",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.398254
+    },
+    {
+      "source": "https://openalex.org/W4311844228",
+      "target": "https://openalex.org/W4385295851",
+      "weight": 0.398168
+    },
+    {
+      "source": "https://openalex.org/W2044375974",
+      "target": "https://openalex.org/W3119843337",
+      "weight": 0.392482
+    },
+    {
+      "source": "https://openalex.org/W1973462980",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.391916
+    },
+    {
+      "source": "https://openalex.org/W2165710552",
+      "target": "https://openalex.org/W2507874699",
+      "weight": 0.390195
+    },
+    {
+      "source": "https://openalex.org/W1973462980",
+      "target": "https://openalex.org/W3022823009",
+      "weight": 0.388937
+    },
+    {
+      "source": "https://openalex.org/W2159704524",
+      "target": "https://openalex.org/W2555285448",
+      "weight": 0.387264
+    },
+    {
+      "source": "https://openalex.org/W1967120946",
+      "target": "https://openalex.org/W2555285448",
+      "weight": 0.385071
+    },
+    {
+      "source": "https://openalex.org/W2775795482",
+      "target": "https://openalex.org/W3022823009",
+      "weight": 0.382828
+    },
+    {
+      "source": "https://openalex.org/W1973462980",
+      "target": "https://openalex.org/W2064210252",
+      "weight": 0.378295
+    },
+    {
+      "source": "https://openalex.org/W4392650143",
+      "target": "https://openalex.org/W4413100879",
+      "weight": 0.375446
+    },
+    {
+      "source": "https://openalex.org/W2775795482",
+      "target": "https://openalex.org/W2985591769",
+      "weight": 0.37372
+    },
+    {
+      "source": "https://openalex.org/W3115265383",
+      "target": "https://openalex.org/W4413100879",
+      "weight": 0.371946
+    },
+    {
+      "source": "https://openalex.org/W2775795482",
+      "target": "https://openalex.org/W4221131867",
+      "weight": 0.371601
+    },
+    {
+      "source": "https://openalex.org/W2598811737",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.366273
+    },
+    {
+      "source": "https://openalex.org/W1798173089",
+      "target": "https://openalex.org/W2884604777",
+      "weight": 0.365976
+    },
+    {
+      "source": "https://openalex.org/W4385295851",
+      "target": "https://openalex.org/W4388251435",
+      "weight": 0.364421
+    },
+    {
+      "source": "https://openalex.org/W2044375974",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.363834
+    },
+    {
+      "source": "https://openalex.org/W2555285448",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.362657
+    },
+    {
+      "source": "https://openalex.org/W2555285448",
+      "target": "https://openalex.org/W4413100879",
+      "weight": 0.361998
+    },
+    {
+      "source": "https://openalex.org/W2158042012",
+      "target": "https://openalex.org/W2560386047",
+      "weight": 0.36059
+    },
+    {
+      "source": "https://openalex.org/W2775795482",
+      "target": "https://openalex.org/W2884604777",
+      "weight": 0.360317
+    },
+    {
+      "source": "https://openalex.org/W1973462980",
+      "target": "https://openalex.org/W4221131867",
+      "weight": 0.3548
+    },
+    {
+      "source": "https://openalex.org/W2158042012",
+      "target": "https://openalex.org/W2790869133",
+      "weight": 0.353934
+    },
+    {
+      "source": "https://openalex.org/W2775795482",
+      "target": "https://openalex.org/W2803582853",
+      "weight": 0.353824
+    },
+    {
+      "source": "https://openalex.org/W2775795482",
+      "target": "https://openalex.org/W4385295851",
+      "weight": 0.353598
+    },
+    {
+      "source": "https://openalex.org/W2790869133",
+      "target": "https://openalex.org/W4413100879",
+      "weight": 0.352547
+    },
+    {
+      "source": "https://openalex.org/W2064210252",
+      "target": "https://openalex.org/W4385295851",
+      "weight": 0.348309
+    },
+    {
+      "source": "https://openalex.org/W2775795482",
+      "target": "https://openalex.org/W4311844228",
+      "weight": 0.348299
+    },
+    {
+      "source": "https://openalex.org/W2159704524",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.347097
+    },
+    {
+      "source": "https://openalex.org/W2804849762",
+      "target": "https://openalex.org/W4413100879",
+      "weight": 0.346403
+    },
+    {
+      "source": "https://openalex.org/W2159704524",
+      "target": "https://openalex.org/W4413100879",
+      "weight": 0.345553
+    },
+    {
+      "source": "https://openalex.org/W2169200662",
+      "target": "https://openalex.org/W4392650143",
+      "weight": 0.345248
+    },
+    {
+      "source": "https://openalex.org/W2096016231",
+      "target": "https://openalex.org/W4221131867",
+      "weight": 0.344872
+    },
+    {
+      "source": "https://openalex.org/W4385295851",
+      "target": "https://openalex.org/W4413100879",
+      "weight": 0.343452
+    },
+    {
+      "source": "https://openalex.org/W2775795482",
+      "target": "https://openalex.org/W4388251435",
+      "weight": 0.343086
+    },
+    {
+      "source": "https://openalex.org/W2158042012",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.341642
+    },
+    {
+      "source": "https://openalex.org/W3022823009",
+      "target": "https://openalex.org/W4221131867",
+      "weight": 0.341617
+    },
+    {
+      "source": "https://openalex.org/W2775795482",
+      "target": "https://openalex.org/W4307496535",
+      "weight": 0.341362
+    },
+    {
+      "source": "https://openalex.org/W1967120946",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.341031
+    },
+    {
+      "source": "https://openalex.org/W2044375974",
+      "target": "https://openalex.org/W2884604777",
+      "weight": 0.340924
+    },
+    {
+      "source": "https://openalex.org/W2142275018",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.340001
+    },
+    {
+      "source": "https://openalex.org/W2775795482",
+      "target": "https://openalex.org/W2790869133",
+      "weight": 0.338944
+    },
+    {
+      "source": "https://openalex.org/W2560386047",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.33877
+    },
+    {
+      "source": "https://openalex.org/W2775795482",
+      "target": "https://openalex.org/W3163521454",
+      "weight": 0.337778
+    },
+    {
+      "source": "https://openalex.org/W2158042012",
+      "target": "https://openalex.org/W4413100879",
+      "weight": 0.337676
+    },
+    {
+      "source": "https://openalex.org/W2775795482",
+      "target": "https://openalex.org/W4413100879",
+      "weight": 0.336881
+    },
+    {
+      "source": "https://openalex.org/W1967120946",
+      "target": "https://openalex.org/W2158042012",
+      "weight": 0.336771
+    },
+    {
+      "source": "https://openalex.org/W2247278173",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.33639
+    },
+    {
+      "source": "https://openalex.org/W1967120946",
+      "target": "https://openalex.org/W2169200662",
+      "weight": 0.335919
+    },
+    {
+      "source": "https://openalex.org/W2775795482",
+      "target": "https://openalex.org/W2804849762",
+      "weight": 0.335902
+    },
+    {
+      "source": "https://openalex.org/W2158042012",
+      "target": "https://openalex.org/W4392650143",
+      "weight": 0.33526
+    },
+    {
+      "source": "https://openalex.org/W1798173089",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.333422
+    },
+    {
+      "source": "https://openalex.org/W2570462922",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.333234
+    },
+    {
+      "source": "https://openalex.org/W1967120946",
+      "target": "https://openalex.org/W3115265383",
+      "weight": 0.333214
+    },
+    {
+      "source": "https://openalex.org/W2169200662",
+      "target": "https://openalex.org/W4413100879",
+      "weight": 0.333041
+    },
+    {
+      "source": "https://openalex.org/W2169200662",
+      "target": "https://openalex.org/W2790869133",
+      "weight": 0.33044
+    },
+    {
+      "source": "https://openalex.org/W2775795482",
+      "target": "https://openalex.org/W3115265383",
+      "weight": 0.330085
+    },
+    {
+      "source": "https://openalex.org/W2804849762",
+      "target": "https://openalex.org/W4392650143",
+      "weight": 0.328373
+    },
+    {
+      "source": "https://openalex.org/W2037347440",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.325667
+    },
+    {
+      "source": "https://openalex.org/W2775795482",
+      "target": "https://openalex.org/W4392650143",
+      "weight": 0.325272
+    },
+    {
+      "source": "https://openalex.org/W2169200662",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.322944
+    },
+    {
+      "source": "https://openalex.org/W2775795482",
+      "target": "https://openalex.org/W3119843337",
+      "weight": 0.319264
+    },
+    {
+      "source": "https://openalex.org/W2803582853",
+      "target": "https://openalex.org/W3115265383",
+      "weight": 0.316889
+    },
+    {
+      "source": "https://openalex.org/W2790869133",
+      "target": "https://openalex.org/W3115265383",
+      "weight": 0.315501
+    },
+    {
+      "source": "https://openalex.org/W2064210252",
+      "target": "https://openalex.org/W4413100879",
+      "weight": 0.313821
+    },
+    {
+      "source": "https://openalex.org/W2775795482",
+      "target": "https://openalex.org/W4220797687",
+      "weight": 0.300472
+    },
+    {
+      "source": "https://openalex.org/W1967120946",
+      "target": "https://openalex.org/W4413100879",
+      "weight": 0.297462
+    },
+    {
+      "source": "https://openalex.org/W2790869133",
+      "target": "https://openalex.org/W2803582853",
+      "weight": 0.278178
+    },
+    {
+      "source": "https://openalex.org/W2044375974",
+      "target": "https://openalex.org/W2142275018",
+      "weight": 0.231006
+    },
+    {
+      "source": "https://openalex.org/W1798173089",
+      "target": "https://openalex.org/W2142275018",
+      "weight": 0.214855
+    },
+    {
+      "source": "https://openalex.org/W1967120946",
+      "target": "https://openalex.org/W2037347440",
+      "weight": 0.214804
+    },
+    {
+      "source": "https://openalex.org/W1967120946",
+      "target": "https://openalex.org/W2247278173",
+      "weight": 0.201413
+    },
+    {
+      "source": "https://openalex.org/W1967120946",
+      "target": "https://openalex.org/W2142275018",
+      "weight": 0.188946
+    },
+    {
+      "source": "https://openalex.org/W2021252085",
+      "target": "https://openalex.org/W2064210252",
+      "weight": 0.18372
+    },
+    {
+      "source": "https://openalex.org/W2101835520",
+      "target": "https://openalex.org/W2165710552",
+      "weight": 0.183406
+    },
+    {
+      "source": "https://openalex.org/W2013824955",
+      "target": "https://openalex.org/W2101835520",
+      "weight": 0.17698
+    },
+    {
+      "source": "https://openalex.org/W2803582853",
+      "target": "https://openalex.org/W2985591769",
+      "weight": 0.176579
+    },
+    {
+      "source": "https://openalex.org/W2101835520",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.175167
+    },
+    {
+      "source": "https://openalex.org/W2158042012",
+      "target": "https://openalex.org/W2159704524",
+      "weight": 0.170918
+    },
+    {
+      "source": "https://openalex.org/W2101835520",
+      "target": "https://openalex.org/W2507874699",
+      "weight": 0.169195
+    },
+    {
+      "source": "https://openalex.org/W2790869133",
+      "target": "https://openalex.org/W2985591769",
+      "weight": 0.167452
+    },
+    {
+      "source": "https://openalex.org/W1967120946",
+      "target": "https://openalex.org/W3119843337",
+      "weight": 0.167412
+    },
+    {
+      "source": "https://openalex.org/W2985591769",
+      "target": "https://openalex.org/W4311844228",
+      "weight": 0.166834
+    },
+    {
+      "source": "https://openalex.org/W2507874699",
+      "target": "https://openalex.org/W3022823009",
+      "weight": 0.166734
+    },
+    {
+      "source": "https://openalex.org/W2021252085",
+      "target": "https://openalex.org/W2101835520",
+      "weight": 0.164125
+    },
+    {
+      "source": "https://openalex.org/W2086949060",
+      "target": "https://openalex.org/W2888537731",
+      "weight": 0.163829
+    },
+    {
+      "source": "https://openalex.org/W2013824955",
+      "target": "https://openalex.org/W2507874699",
+      "weight": 0.158493
+    },
+    {
+      "source": "https://openalex.org/W2888537731",
+      "target": "https://openalex.org/W3022823009",
+      "weight": 0.158424
+    },
+    {
+      "source": "https://openalex.org/W2021252085",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.155965
+    },
+    {
+      "source": "https://openalex.org/W2775795482",
+      "target": "https://openalex.org/W2888537731",
+      "weight": 0.154178
+    },
+    {
+      "source": "https://openalex.org/W2013824955",
+      "target": "https://openalex.org/W2888537731",
+      "weight": 0.153969
+    },
+    {
+      "source": "https://openalex.org/W2086949060",
+      "target": "https://openalex.org/W2507874699",
+      "weight": 0.153331
+    },
+    {
+      "source": "https://openalex.org/W3163521454",
+      "target": "https://openalex.org/W4221131867",
+      "weight": 0.151092
+    },
+    {
+      "source": "https://openalex.org/W2096016231",
+      "target": "https://openalex.org/W2101835520",
+      "weight": 0.150887
+    },
+    {
+      "source": "https://openalex.org/W2013824955",
+      "target": "https://openalex.org/W2165710552",
+      "weight": 0.150483
+    },
+    {
+      "source": "https://openalex.org/W2021252085",
+      "target": "https://openalex.org/W2888537731",
+      "weight": 0.14969
+    },
+    {
+      "source": "https://openalex.org/W2804849762",
+      "target": "https://openalex.org/W3115265383",
+      "weight": 0.148195
+    },
+    {
+      "source": "https://openalex.org/W1973462980",
+      "target": "https://openalex.org/W2086949060",
+      "weight": 0.146902
+    },
+    {
+      "source": "https://openalex.org/W2159704524",
+      "target": "https://openalex.org/W2570462922",
+      "weight": 0.145666
+    },
+    {
+      "source": "https://openalex.org/W1973462980",
+      "target": "https://openalex.org/W2021252085",
+      "weight": 0.142361
+    },
+    {
+      "source": "https://openalex.org/W2021252085",
+      "target": "https://openalex.org/W2598811737",
+      "weight": 0.138475
+    },
+    {
+      "source": "https://openalex.org/W2570462922",
+      "target": "https://openalex.org/W2790869133",
+      "weight": 0.138325
+    },
+    {
+      "source": "https://openalex.org/W2096016231",
+      "target": "https://openalex.org/W2775795482",
+      "weight": 0.135119
+    },
+    {
+      "source": "https://openalex.org/W3163521454",
+      "target": "https://openalex.org/W4307496535",
+      "weight": 0.128623
+    },
+    {
+      "source": "https://openalex.org/W2507874699",
+      "target": "https://openalex.org/W2598811737",
+      "weight": 0.127344
+    },
+    {
+      "source": "https://openalex.org/W4221131867",
+      "target": "https://openalex.org/W4307496535",
+      "weight": 0.125517
+    },
+    {
+      "source": "https://openalex.org/W2096016231",
+      "target": "https://openalex.org/W3022823009",
+      "weight": 0.125012
+    },
+    {
+      "source": "https://openalex.org/W2555285448",
+      "target": "https://openalex.org/W2570462922",
+      "weight": 0.122574
+    },
+    {
+      "source": "https://openalex.org/W2247278173",
+      "target": "https://openalex.org/W2884604777",
+      "weight": 0.12243
+    },
+    {
+      "source": "https://openalex.org/W2598811737",
+      "target": "https://openalex.org/W4221131867",
+      "weight": 0.121583
+    },
+    {
+      "source": "https://openalex.org/W2096016231",
+      "target": "https://openalex.org/W2888537731",
+      "weight": 0.12152
+    },
+    {
+      "source": "https://openalex.org/W4307496535",
+      "target": "https://openalex.org/W4388251435",
+      "weight": 0.12075
+    },
+    {
+      "source": "https://openalex.org/W4388251435",
+      "target": "https://openalex.org/W4413100879",
+      "weight": 0.115434
+    },
+    {
+      "source": "https://openalex.org/W2555285448",
+      "target": "https://openalex.org/W3163521454",
+      "weight": 0.114744
+    },
+    {
+      "source": "https://openalex.org/W2804849762",
+      "target": "https://openalex.org/W4388251435",
+      "weight": 0.114461
+    },
+    {
+      "source": "https://openalex.org/W2985591769",
+      "target": "https://openalex.org/W3163521454",
+      "weight": 0.107986
+    },
+    {
+      "source": "https://openalex.org/W2985591769",
+      "target": "https://openalex.org/W4307496535",
+      "weight": 0.107359
+    },
+    {
+      "source": "https://openalex.org/W2159704524",
+      "target": "https://openalex.org/W4311844228",
+      "weight": 0.105744
+    },
+    {
+      "source": "https://openalex.org/W2064210252",
+      "target": "https://openalex.org/W2884604777",
+      "weight": 0.105728
+    },
+    {
+      "source": "https://openalex.org/W4221131867",
+      "target": "https://openalex.org/W4311844228",
+      "weight": 0.103863
+    }
+  ],
+  "metadata": {
+    "seed_title": "Synthetic transcription elongation factors license transcription across repressive chromatin",
+    "node_count": 41,
+    "edge_count": 161,
+    "bibliography_overlap": {
+      "matched": 9,
+      "target": 40,
+      "recall": 0.225
+    }
+  }
+}
